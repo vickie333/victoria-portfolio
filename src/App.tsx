@@ -3,6 +3,7 @@ import Hero from "./components/main/Hero";
 import About from "./components/main/About";
 import Experiences from "./components/main/Experiencies";
 import Projects from "./components/main/Projects";
+import Company from "./components/footer/Company";
 import Contact from "./components/footer/Contact";
 import { LanguageProvider } from "./context/LanguajeContext";
 import "@fontsource/open-sans";
@@ -25,6 +26,7 @@ const App = () => {
 					<Technologies />
 					<Experiences />
 					<Projects />
+					<Company />
 					<Contact />
 				</div>
 			</div>

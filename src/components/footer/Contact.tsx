@@ -16,22 +16,6 @@ const Contact: React.FC = () => {
 				{t("contact.title")}
 			</motion.h2>
 			<div className="text-center tracking-tighter">
-				<motion.p
-					whileInView={{ opacity: 1, x: 0 }}
-					initial={{ opacity: 0, x: -100 }}
-					transition={{ duration: 0.5 }}
-					className="my-4 text-slate-900"
-				>
-					{t("contact.address")}
-				</motion.p>
-				<motion.p
-					whileInView={{ opacity: 1, x: 0 }}
-					initial={{ opacity: 0, x: -100 }}
-					transition={{ duration: 0.5 }}
-					className="my-4 text-slate-900"
-				>
-					{t("contact.phoneNo")}
-				</motion.p>
 				<a
 					className="border-b  border-neutral-900 pb-4 text-center text-blue-500 hover:text-blue-700"
 					href={`mailto:${t("contact.email")}`}

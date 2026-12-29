@@ -75,10 +75,12 @@
       "url": "https://github.com/vickie333/Six-Degrees-of-Separation"
     }
   ],
+  "company": {
+    "title": "Company",
+    "about": "We design and build mobile apps for Android and iOS, and web products."
+  },
   "contact": {
     "title": "Contact",
-    "address": "Street Leila Diniz, 389, Maria Antonieta, Pinhais, Curitiba, Brasil",
-    "phoneNo": "(95) 98427-4616",
     "email": "mariavictoriaperezcontreras@gmail.com"
   }
 }
